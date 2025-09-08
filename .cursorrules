@@ -1,0 +1,46 @@
+# CryptoForecast AI - Coding Standards
+
+## Naming Conventions
+- Use camelCase for variables, functions, and component props
+- Use PascalCase for component names and types
+- Use kebab-case for file names (except components which use PascalCase)
+- Use SCREAMING_SNAKE_CASE for constants
+
+## Code Style
+- Use 2 spaces for indentation
+- Use semicolons at the end of statements
+- Use single quotes for strings unless interpolation is needed
+- Use trailing commas in objects and arrays
+- Use const/let instead of var
+
+## Component Guidelines
+- Create reusable components in src/components/ui/
+- Use TypeScript interfaces for props
+- Implement proper error boundaries
+- Use React.memo for performance optimization when needed
+- Keep components focused on single responsibility
+
+## Styling Framework
+- Use Tailwind CSS as the primary styling framework
+- Prefer Tailwind utility classes over custom CSS
+- Use CSS variables for theming (defined in globals.css)
+- Follow mobile-first responsive design principles
+- Use consistent spacing scale (4, 8, 12, 16, 24, 32, 48, 64px)
+
+## File Organization
+- Group related components in folders
+- Use index.ts files for clean imports
+- Keep business logic separate from UI components
+- Use custom hooks for reusable stateful logic
+
+## Performance
+- Lazy load routes and heavy components
+- Optimize images and assets
+- Use React.memo for expensive components
+- Implement proper loading states
+
+## Accessibility
+- Use semantic HTML elements
+- Include proper ARIA labels
+- Ensure keyboard navigation works
+- Maintain proper color contrast ratios
