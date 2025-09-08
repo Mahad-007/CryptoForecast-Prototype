@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Play, Calendar, DollarSign, TrendingUp, TrendingDown } from 'lucide-react';
+import { Play, Calendar, DollarSign, TrendingUp } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 

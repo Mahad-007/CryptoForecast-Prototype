@@ -24,7 +24,22 @@ interface SimulationParams {
 export const Sandbox: React.FC = () => {
   const [selectedPeriod, setSelectedPeriod] = useState<HistoricalPeriod | null>(null);
   const [isRunning, setIsRunning] = useState(false);
-  const [simulationResults, setSimulationResults] = useState(null);
+  const [simulationResults, setSimulationResults] = useState<{
+    data: Array<{
+      time: string;
+      portfolioValue: number;
+      bitcoinPrice: number;
+      trades: number;
+    }>;
+    summary: {
+      totalReturn: number;
+      totalTrades: number;
+      winRate: number;
+      maxDrawdown: number;
+      sharpeRatio: number;
+      finalValue: number;
+    };
+  } | null>(null);
 
   // Mock simulation function
   const runSimulation = async (params: SimulationParams) => {

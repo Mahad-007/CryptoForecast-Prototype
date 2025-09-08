@@ -1,6 +1,6 @@
 import React from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Settings as SettingsIcon, User, Bell, Shield, Palette } from 'lucide-react';
+import { User, Bell, Shield, Palette } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 export const Settings: React.FC = () => {
